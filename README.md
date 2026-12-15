@@ -96,7 +96,7 @@ brand and every future short follows it.
 Requirements: [Claude Code](https://claude.com/claude-code) · Node 18+ · Python 3.10+ ·
 `ffmpeg` on PATH · an [ElevenLabs](https://elevenlabs.io) key (voice/SFX/music). For the
 generative track add a [fal.ai](https://fal.ai) key or optionally an
-[Atlas Cloud](https://www.atlascloud.ai) key; for collage layer production:
+[Atlas Cloud](https://www.atlascloud.ai?utm_source=github&utm_medium=link&utm_campaign=claude-faceless-shorts-creator) key; for collage layer production:
 `pip install pillow rembg playwright && playwright install chromium` (the only pip installs
 in the repo — everything else is stdlib).
 
